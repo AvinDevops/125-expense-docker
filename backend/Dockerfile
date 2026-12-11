@@ -1,4 +1,4 @@
-FROM node:20-bullseye-slim
+FROM node:22-trixie
 EXPOSE 8080
 ENV DB_HOST=mysql
 RUN useradd expense
