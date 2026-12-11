@@ -4,6 +4,7 @@ networks:
     name: expense
 volumes:
   mysql:
+    extrenal: true
 services:
   mysql:
     image: mysql:v1.0
